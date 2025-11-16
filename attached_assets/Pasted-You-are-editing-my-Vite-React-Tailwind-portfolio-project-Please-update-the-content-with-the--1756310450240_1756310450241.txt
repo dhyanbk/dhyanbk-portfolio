@@ -1,0 +1,82 @@
+You are editing my Vite + React + Tailwind portfolio project.  
+Please update the content with the following personal details and project information while keeping the layout, design, and animations exactly the same:  
+
+----------------------------------------------------
+👤 Personal Information
+----------------------------------------------------
+- Name: Dhyan BK  
+- Email: dhyan6272@gmail.com  
+- Phone: +91-6364618436  
+- LinkedIn: https://www.linkedin.com/in/dhyanbk  
+- GitHub: https://github.com/dhyanbk  
+
+----------------------------------------------------
+📝 About Me Section
+----------------------------------------------------
+Replace with the following text:  
+
+"Hi, I’m **Dhyan BK**, a passionate developer and technology enthusiast.  
+I specialize in **AI & ML, web development, and interactive projects**.  
+Currently pursuing **B.E. in Computer Science (AI & ML)** with a CGPA of 8.5 at Sahyadri College of Engineering and Management, Mangaluru.  
+This portfolio highlights my **skills, projects, and achievements** in building innovative and practical solutions."  
+
+----------------------------------------------------
+💻 Skills Section
+----------------------------------------------------
+Replace skills grid with these categories:  
+
+- **Languages:** C, C++, Python, Java, JavaScript, HTML, CSS  
+- **Frameworks/Tech:** React.js, Next.js, Tailwind, Node.js, Flask, TensorFlow, OpenCV, Unity  
+- **Databases:** MySQL, MongoDB, Firebase  
+- **Tools & Platforms:** Git, VS Code, Postman, Jupyter, Linux, AWS  
+- **Design/Modeling:** Blender, VLSI (Cadence Virtuoso), CAD, SolidWorks  
+
+----------------------------------------------------
+🚀 Projects Section
+----------------------------------------------------
+Replace the existing projects with these:  
+
+1. **Automated Detection of Surface and Dimensional Defects**  
+   - Vision-based system combining camera and LiDAR to detect surface & dimensional defects.  
+   - Used LiDAR-based 3D scanning for tolerance validation.  
+   - Implemented deep learning for anomaly detection.  
+   - Built with Python, TensorFlow, and Streamlit.  
+
+2. **Dynamic Sign Language Converter (Sign-to-Sign Live Detection using LSTM)**  
+   - Real-time LSTM-based system that detects hand gestures and converts them into text/speech.  
+   - Enhances communication accessibility for speech and hearing-impaired users.  
+
+3. **Esports Points Table Generator Website**  
+   - Built a dynamic website to generate, manage, and display esports tournament points tables.  
+   - Supports team rankings, match results, and leaderboard updates in real-time.  
+
+4. **AI-Powered Image Replica Website**  
+   - Web application where users can upload an image and receive an AI-generated replica.  
+   - Demonstrates AI-based image transformation and processing.  
+
+5. **Southern Offroad Challengers – Club Website**  
+   - Developed official website with event schedules, gallery, and announcements.  
+   - Responsive mobile-first design with SEO and accessibility improvements.  
+
+6. **Aparna Steel Industries – Corporate Website**  
+   - Created a corporate site with product catalog and contact form.  
+   - Implemented secure hosting and email integration.  
+
+7. **CueClub – Café Order Management System**  
+   - Desktop-based system using Java Swing, JDBC, and MySQL for order & inventory management.  
+   - Improved real-time tracking of orders and stock.  
+
+----------------------------------------------------
+📞 Contact Section
+----------------------------------------------------
+- Email: dhyan6272@gmail.com  
+- Phone: +91-6364618436  
+- LinkedIn: https://www.linkedin.com/in/dhyanbk  
+- GitHub: https://github.com/dhyanbk  
+
+----------------------------------------------------
+⚡ Final Notes
+----------------------------------------------------
+- Do NOT change the design, animations, or layout of the website.  
+- Only update the text/content with the above details.  
+- Keep all sections styled consistently as in the original.  
